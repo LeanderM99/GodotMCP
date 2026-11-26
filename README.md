@@ -81,7 +81,7 @@ Two components:
 
 ## Tools
 
-45 tools across 7 categories.
+49 tools across 7 categories.
 
 ### Project
 

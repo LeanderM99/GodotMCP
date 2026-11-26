@@ -41,4 +41,3 @@ cd mcp-server && npm install && npm run build   # tsc → build/index.js
 ## Pitfalls
 
 - Game window capture and input use `user32.dll` (`Win32Helper.cs`, `InputHandler.cs`): Windows only.
-- README says 45 tools; `src/tools/` registers 49. Keep README in sync when adding tools.
